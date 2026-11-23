@@ -1,0 +1,46 @@
+{
+  "author": {
+    "id": "au-mul9t76ozxf9",
+    "keyId": "050c08195199",
+    "name": "辉煌帝"
+  },
+  "category": "工具",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "战斗统计面板：实时显示我的输出 DPS、总伤害与 EM/热/动/爆 四项构成，以及承受伤害总量与构成。一场从首次命中起算；脱战（停火、5 秒无伤害、无敌对锁定）后数字与计时冻结并标记「已结束」，下一场自动归零。宽高按内容自适应，无按钮、无背景色块。纯登录载荷下发：不写客户端文件、不改服务端源码；改 config.json 只需重启服务端，改界面代码只需重登客户端，都不必重签。",
+  "displayName": "战斗统计器",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/huihuangdi/evejs-mod-evejs-dps-meter/releases/download/v0.2.1/evejs-dps-meter-0.2.1.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261115.x"
+  ],
+  "featured": false,
+  "highlights": [
+    "纯**登录载荷**下发：不写任何客户端文件（`code.ccp` 字节不变），不改服务端源码。",
+    "数据来源：客户端 `sm.GetService('godma').OnDamageMessage`（逐击），只读不改行为——"
+  ],
+  "history": [],
+  "id": "evejs-dps-meter",
+  "publishedAt": "2026-11-23",
+  "readme": [
+    "实时战斗统计面板：在游戏客户端里显示**我的输出**与**承受伤害**，一场打完自动冻结，\n下一场自动从零开始。",
+    "游戏自带的浮动伤害数字与伤害日志照常工作。"
+  ],
+  "repo": "https://github.com/huihuangdi/evejs-mod-evejs-dps-meter",
+  "requiresRestart": true,
+  "sha256": "f75cc368bf2f851c6369fa758e28e88eb6b7a0a46843b891fd5cb5567cbb2004",
+  "sizeBytes": 40409,
+  "tags": [
+    "DPS",
+    "战斗统计",
+    "HUD",
+    "面板"
+  ],
+  "version": "0.2.1"
+}
